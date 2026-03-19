@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ระบบติดตามพัสดุ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-title">📦 ระบบติดตามพัสดุ</div>
+        <div class="navbar-right">
+            <span id="user-info"></span>
+            <button onclick="logout()" class="button button-sm button-danger">ออกจากระบบ</button>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- ค้นหา -->
+        <div class="search-bar">
+            <input class="form" type="text" id="search" placeholder="ค้นหาด้วย tracking number หรือชื่อ...">
+            <button onclick="loadParcels()" class="button button-sm">ค้นหา</button>
+        </div>
+
+        <!-- ปุ่มสำหรับ sender -->
+        <div id="sender-actions" style="display:none;">
+            <button onclick="window.location.href='create.html'" class="button">+ สร้างรายการส่งพัสดุ</button>
+        </div>
+
+        <!-- ปุ่มสำหรับ admin -->
+        <div id="admin-actions" style="display:none;">
+            <button onclick="window.location.href='admin.html'" class="button">⚙️ จัดการผู้ใช้งาน</button>
+        </div>
+
+        <!-- ตารางพัสดุ -->
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Tracking Number</th>
+                    <th>รายละเอียด</th>
+                    <th>ผู้ส่ง</th>
+                    <th>ผู้รับ</th>
+                    <th>สถานะ</th>
+                    <th>วันที่สร้าง</th>
+                    <th>จัดการ</th>
+                </tr>
+            </thead>
+            <tbody id="parcel-list">
+                <tr><td colspan="7" class="text-center">กำลังโหลด...</td></tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ - ระบบติดตามพัสดุ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+    <div class="container">
+        <div class="header">ระบบติดตามพัสดุภายใน</div>
+        <div class="subheader">กรุณาเข้าสู่ระบบ</div>
+
+        <div class="form-input">
+            <div class="header-form">Username</div>
+            <input class="form" type="text" name="username" placeholder="กรอก username">
+        </div>
+
+        <div class="form-input">
+            <div class="header-form">Password</div>
+            <input class="form" type="password" name="password" placeholder="กรอก password">
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <button onclick="login()" class="button">เข้าสู่ระบบ</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

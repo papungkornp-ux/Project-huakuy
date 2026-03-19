@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สร้างรายการส่งพัสดุ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-title">📦 ระบบติดตามพัสดุ</div>
+        <div class="navbar-right">
+            <span id="user-info"></span>
+            <button onclick="window.location.href='dashboard.html'" class="button button-sm">← กลับ</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">สร้างรายการส่งพัสดุ</div>
+
+        <div class="form-input">
+            <div class="header-form">ผู้รับ</div>
+            <!-- dropdown รายชื่อ receiver โหลดจาก API -->
+            <select class="form" name="receiver_id">
+                <option value="">-- เลือกผู้รับ --</option>
+            </select>
+        </div>
+
+        <div class="form-input">
+            <div class="header-form">รายละเอียดพัสดุ</div>
+            <textarea class="form" name="description" placeholder="อธิบายรายละเอียดพัสดุ..."></textarea>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <button onclick="createParcel()" class="button">สร้างรายการส่ง</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <script src="create.js"></script>
+</body>
+</html>

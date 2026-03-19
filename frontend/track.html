@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดตามพัสดุ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="navbar-title">📦 ระบบติดตามพัสดุ</div>
+        <div class="navbar-right">
+            <span id="user-info"></span>
+            <button onclick="window.location.href='dashboard.html'" class="button button-sm">← กลับ</button>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- ข้อมูลพัสดุ -->
+        <div id="parcel-detail"></div>
+
+        <!-- ประวัติสถานะ -->
+        <div class="header">ประวัติการติดตาม</div>
+        <div id="parcel-logs"></div>
+
+        <!-- ปุ่มเปลี่ยนสถานะ (แสดงตาม role และสถานะปัจจุบัน) -->
+        <div id="action-area"></div>
+
+        <!-- QR Code -->
+        <div class="header">QR Code พัสดุ</div>
+        <div id="qrcode" class="qrcode-area"></div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    <!-- QR Code library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="track.js"></script>
+</body>
+</html>
