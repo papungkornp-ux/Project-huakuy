@@ -11,10 +11,8 @@ const port = process.env.PORT || 8000;
 app.use(bodyParser.json());
 app.use(cors());
 
-// เสิร์ฟไฟล์ frontend จากโฟลเดอร์ frontend
 app.use(express.static('../frontend'));
 
-// Routes
 const authRoutes = require('./routes/auth');
 const parcelRoutes = require('./routes/parcels');
 const userRoutes = require('./routes/users');

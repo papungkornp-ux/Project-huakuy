@@ -8,7 +8,6 @@ body {
     margin: 0;
 }
 
-/* ========== NAVBAR ========== */
 .navbar {
     background-color: #2c3e50;
     color: white;
@@ -29,14 +28,12 @@ body {
     gap: 12px;
 }
 
-/* ========== CONTAINER ========== */
 .container {
     max-width: 900px;
     margin: 32px auto;
     padding: 0 16px;
 }
 
-/* หน้า login ให้ container เล็กลงและอยู่กลางจอ */
 body.login-page {
     display: flex;
     justify-content: center;
@@ -53,7 +50,6 @@ body.login-page .container {
     margin: 0;
 }
 
-/* ========== TYPOGRAPHY ========== */
 .header {
     font-size: 22px;
     font-weight: bold;
@@ -74,7 +70,6 @@ body.login-page .container {
     padding: 16px;
 }
 
-/* ========== FORM ========== */
 .form-input {
     margin-bottom: 16px;
 }
@@ -91,6 +86,8 @@ body.login-page .container {
     border: 1px solid #ddd;
     border-radius: 6px;
     font-size: 14px;
+    margin-top: 21px;
+    margin-bottom: 15px;
 }
 
 textarea.form {
@@ -102,7 +99,6 @@ select.form {
     background-color: white;
 }
 
-/* ========== BUTTON ========== */
 .button {
     display: inline-block;
     padding: 10px 20px;
@@ -121,6 +117,7 @@ select.form {
 }
 
 .button-sm {
+    margin-top: 20px;
     padding: 6px 14px;
     font-size: 13px;
 }
@@ -141,7 +138,6 @@ select.form {
     background-color: #1e8449;
 }
 
-/* ========== MESSAGE ========== */
 .message {
     padding: 10px;
     border-radius: 6px;
@@ -161,18 +157,17 @@ select.form {
     display: block;
 }
 
-/* ========== SEARCH BAR ========== */
 .search-bar {
     display: flex;
     gap: 8px;
     margin-bottom: 16px;
+    margin: 19.9px;
 }
 
 .search-bar .form {
     flex: 1;
 }
 
-/* ========== TABLE ========== */
 .table {
     width: 100%;
     border-collapse: collapse;
@@ -211,12 +206,12 @@ select.form {
     font-size: 12px;
 }
 
-/* ========== BADGE (สถานะ) ========== */
 .badge {
     padding: 4px 10px;
     border-radius: 20px;
     font-size: 12px;
     font-weight: bold;
+    white-space: nowrap;
 }
 
 .badge-pending {
@@ -234,7 +229,6 @@ select.form {
     color: white;
 }
 
-/* ========== CARD (track page) ========== */
 .card {
     background: white;
     border-radius: 8px;
@@ -264,7 +258,6 @@ select.form {
     color: #333;
 }
 
-/* ========== LOG (tracking history) ========== */
 .log-item {
     display: flex;
     gap: 16px;
@@ -290,12 +283,3 @@ select.form {
     color: #888;
 }
 
-/* ========== QR CODE ========== */
-.qrcode-area {
-    background: white;
-    display: inline-block;
-    padding: 16px;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
-    margin-bottom: 24px;
-}
